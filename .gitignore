@@ -1,0 +1,12 @@
+OpenOrbis/
+compiler/
+__pycache__/
+*.o
+*.elf
+*.oelf
+*.bin
+*.gp4
+*.pkg
+*.raw
+sce_module/
+sce_sys/

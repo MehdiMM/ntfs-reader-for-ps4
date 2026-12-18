@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="218" height="42" viewBox="0 0 218 42" role="img" aria-label="Download PKG v1.02">
+  <rect x="1" y="1" width="216" height="40" rx="8" fill="#132339" stroke="#435972"/>
+  <path d="M22 11v12m-5-5 5 5 5-5m-11 9v3h12v-3" fill="none" stroke="#62f5c5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="40" y="26" fill="#f3f8ff" font-family="Verdana,sans-serif" font-size="13" font-weight="700">Download PKG</text>
+  <rect x="157" y="9" width="51" height="24" rx="5" fill="#62f5c5"/>
+  <text x="182.5" y="25" fill="#071723" font-family="Verdana,sans-serif" font-size="11" font-weight="700" text-anchor="middle">v1.02</text>
+</svg>
